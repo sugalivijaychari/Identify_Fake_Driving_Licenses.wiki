@@ -1,11 +1,42 @@
 ***
 
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [ABSTRACT](#abstract)
+- [1: INTRODUCTION](#1-introduction)
+	- [1.1: About Blockchain Technology:-](#11-about-blockchain-technology-)
+	- [1.2: How much relevant is Blockchain Technology to the practical field?](#12-how-much-relevant-is-blockchain-technology-to-the-practical-field)
+	- [1.3: Importance of the proposed study:-](#13-importance-of-the-proposed-study-)
+- [2: IDENTIFICATION OF PROBLEM](#2-identification-of-problem)
+	- [2.1: Brief background of the problem:-](#21-brief-background-of-the-problem-)
+	- [2.2: Studies on this type of problem:-](#22-studies-on-this-type-of-problem-)
+	- [2.3: Lead points for taking the present work:-](#23-lead-points-for-taking-the-present-work-)
+	- [2.4: Definition of the problem:-](#24-definition-of-the-problem-)
+- [3: PRE-ANALYSIS, METHODS, AND TASKS USED TO SOLVE](#3-pre-analysis-methods-and-tasks-used-to-solve)
+	- [3.1: Structure of the existing system:-](#31-structure-of-the-existing-system-)
+	- [3.2: Sources of data storage used in the existing system:-](#32-sources-of-data-storage-used-in-the-existing-system-)
+	- [3.3: Accessibility and permissions:-](#33-accessibility-and-permissions-)
+	- [3.4: Loopholes in the above-discussed system:-](#34-loopholes-in-the-above-discussed-system-)
+	- [3.5: Suitable solutions:-](#35-suitable-solutions-)
+	- [3.6: Method to solve the problem statement:-](#36-method-to-solve-the-problem-statement-)
+	- [3.7: Tasks to implement the above method:-](#37-tasks-to-implement-the-above-method-)
+- [4: WORKING DESCRIPTION OF PROJECT](#4-working-description-of-project)
+	- [4.1: Softwares, tools, and dependencies used:-](#41-softwares-tools-and-dependencies-used-)
+	- [4.2: Technologies involved:-](#42-technologies-involved-)
+	- [4.3 Smart contract details:-](#43-smart-contract-details-)
+- [5: RESULT, INTERPRETATION OF RESULT & FUTURE WORK](#5-result-interpretation-of-result-future-work)
+	- [5.1: Result:-](#51-result-)
+	- [5.2: Interpretation of the result:-](#52-interpretation-of-the-result-)
+	- [5.3: Future work:-](#53-future-work-)
+- [REFERENCES](#references)
+
+<!-- /TOC -->
 
 # ABSTRACT
 
 In the modern generation, storing and monitoring the data is a huge challenge. Every organization should take care of security issues to protect the data. Most of the organizations use centralized servers and databases to save, control, monitor the data of an organization. This practice is not standardized as some of the factors affect to steal the data in centralized databases. Those factors can be distinguished as internal and external factors.
 
-With respect to internal factors, we should observe clearly about the present situation happening with the maintenance of centralized servers. The entities or users who have accessibility to control the data i.e., an admin, and other authorized bodies have access to control and maintain the data. Let us assume the organization which is maintaining this centralized server belongs to any of the governmental bodies and the admin or other authorized persons are the employees in such a governmental institute. There comes a situation where admins or authorized persons uses their power of accessibility for their own benefits to change the data or information in such centralized servers. In this situation, it is very hard to find the victims as we trusted to particular centralized persons to control over the whole organization. 
+With respect to internal factors, we should observe clearly about the present situation happening with the maintenance of centralized servers. The entities or users who have accessibility to control the data i.e., an admin, and other authorized bodies have access to control and maintain the data. Let us assume the organization which is maintaining this centralized server belongs to any of the governmental bodies and the admin or other authorized persons are the employees in such a governmental institute. There comes a situation where admins or authorized persons uses their power of accessibility for their own benefits to change the data or information in such centralized servers. In this situation, it is very hard to find the victims as we trusted to particular centralized persons to control over the whole organization.
 
 With respect to external factors, hackers by using more computational power can change the data present in centralized servers for their own benefits. Therefore, centralized servers and centralized authorization is not a standardized practice.
 
@@ -23,7 +54,7 @@ Another major problem is smuggling luxury vehicles to our country from other cou
 
 ## 1.1: About Blockchain Technology:-
 
-Blockchain technology is introduced to the world by a white paper “Bitcoin, a peer-to-peer cash system” written by Satoshi Nakamoto [[1]](https://bitcoin.org/bitcoin.pdf), an anonymous person or group persons. Blockchain technology is cumulative of all other technologies such as decentralized servers, distributed networks, smart contracts, digital signatures, cryptography, hash tables and more. All these technologies are underpinned technologies used in Bitcoin white paper. 
+Blockchain technology is introduced to the world by a white paper “Bitcoin, a peer-to-peer cash system” written by Satoshi Nakamoto [[1]](https://bitcoin.org/bitcoin.pdf), an anonymous person or group persons. Blockchain technology is cumulative of all other technologies such as decentralized servers, distributed networks, smart contracts, digital signatures, cryptography, hash tables and more. All these technologies are underpinned technologies used in Bitcoin white paper.
 
 Decentralized servers are the databases which are not a single entity. Groups of databases which is located in different places are synchronized as a single database is referred to as “Decentralized servers”. This means the data present in a database is replicated to many. The advantage of this is tampering of data is highly impossible as to tamper the data, it must do to all the replicated databases. The data remain as identical and unique where redundancy is not possible.
 
@@ -39,10 +70,10 @@ Cryptography, hash tables, and digital signatures are factors of securitization 
 
 ## 1.2: How much relevant is Blockchain Technology to the practical field?
 
-As our project need to adopt a decentralized way of authorization and decentralized servers, Blockchain Technology is more relevant to study and implement. To practically implement this system, we used to deploy smart contracts in any of the Blockchains. So, we have chosen Ethereum Blockchain is the best among private Blockchains to implement as they provide a platform to build and deploy smart contracts which are written in Solidity programming language on top of their Blockchain. Whereas, private Blockchains cost more to the service they provide compared to Ethereum Blockchain because Ethereum Blockchains have Main and Test networks. Test networks provide free ethers in which every transaction is done in Blockchain worth none. Transaction means an event happen through smart contracts we create. 
+As our project need to adopt a decentralized way of authorization and decentralized servers, Blockchain Technology is more relevant to study and implement. To practically implement this system, we used to deploy smart contracts in any of the Blockchains. So, we have chosen Ethereum Blockchain is the best among private Blockchains to implement as they provide a platform to build and deploy smart contracts which are written in Solidity programming language on top of their Blockchain. Whereas, private Blockchains cost more to the service they provide compared to Ethereum Blockchain because Ethereum Blockchains have Main and Test networks. Test networks provide free ethers in which every transaction is done in Blockchain worth none. Transaction means an event happen through smart contracts we create.
 
 ![Classification of Ethereum Networks](https://github.com/sugalivijaychari/Identify_Fake_Driving_Licenses/blob/master/images/1_2.png)
-			  
+
 Fig. 1.2: Classification of Ethereum Networks
 
 As there are more developers who build smart contracts on top of Ethereum Blockchain to present their work with Decentralized network, Blockchain Technology is relevant to study and to implement in the practical field.
@@ -55,7 +86,10 @@ All the issues we have mentioned earlier can only be solved by studying the Bloc
 
 [Fig. 1.3: Potential applications of Blockchain Technology [2]](https://www.edureka.co/blockchain-training?gclid=EAIaIQobChMIupS5ztSN3wIVVg4rCh1UAgk8EAAYASAAEgJ18_D_BwE)
 
-The fourth quadrant of the above figure Fig. 1.3 is “Identity Management”. Identity management is useful to solve the problems like aadhar maintenance, election cards, bus and rail tickets, license cards and many more. We can easily detect frauds and run governmental organizations securely. 
+The fourth quadrant of the above figure Fig. 1.3 is “Identity Management”. Identity management is useful to solve the problems like aadhar maintenance, election cards, bus and rail tickets, license cards and many more. We can easily detect frauds and run governmental organizations securely.
+
+
+***
 
 
 # 2: IDENTIFICATION OF PROBLEM
@@ -79,7 +113,7 @@ From the above proofs, we can come to a point that fake documents are creating i
 Another major problem is smuggling luxury vehicles to our country from other countries. This is a serious issue for the government and imports and exports department. As this affects the economy rate of our country. We need to provide a solution to this problem. The proof of showing that smuggling of luxury vehicles caught is placed here.
 Note: Click the image to get into the official site news
 
-![Image showing on smuggling vehicles](https://github.com/sugalivijaychari/Identify_Fake_Driving_Licenses/blob/master/images/2_3.png) 
+![Image showing on smuggling vehicles](https://github.com/sugalivijaychari/Identify_Fake_Driving_Licenses/blob/master/images/2_3.png)
 
 [Fig. 2.3: News showing that smuggling luxury vehicles become a trend now overwhelming gold [5]](https://www.business-standard.com/article/specials/luxury-car-smuggling-goes-into-overdrive-197111501025_1.html)
 
@@ -87,8 +121,8 @@ Note: Click the image to get into the official site news
 
 The problems that our country is facing due to the creation of such fake identity cards and smuggling vehicles are mentioned below:
 
-* They are used as proofs to generate fake passports. 
-* They are used to get bank loans. 
+* They are used as proofs to generate fake passports.
+* They are used to get bank loans.
 * Citizens having fake identities may not pay taxes.
 * Good way to terrorists to stay in our country showing fake documents.
 * The easiest way to criminals escapes from our country.
@@ -116,11 +150,14 @@ To reduce the problems on creating fake identity cards and smuggling vehicles, a
 From the above studies, we considered the problem of fake driving license cards and identification of smuggled vehicles. The flaws and vulnerable methods used to maintain the data which are there in the existing system are considered as a problem statement.
 
 
+***
+
+
 # 3: PRE-ANALYSIS, METHODS, AND TASKS USED TO SOLVE
 
 ## 3.1: Structure of the existing system:-
 
-To study on flaws of the existing system, it is important to analyze the existing structure to identify the fake driving license cards and smuggled vehicles in our day-to-daily life. 
+To study on flaws of the existing system, it is important to analyze the existing structure to identify the fake driving license cards and smuggled vehicles in our day-to-daily life.
 Two types of methods to create fake license cards which we considered are:
 * Doing forgery of signatures, a model of driving license card and printing independently including victim photograph with any of the random unique license number.
 * The other method possible is giving bribes to an officer in the RTO office to accept the fake application with fake details. (Taken example as the fake applicant is in Andhra Pradesh State, India.)
@@ -129,7 +166,7 @@ We generally know the process of checking driving license cards in Andhra Prades
 
 Now consider the two methods of creating fake license cards. When fake driving license cards are created through the first method - forgery method, the victim is taken into action with no effort. But when those fake driving license cards are created through the second-mentioned method - giving bribes to the officer to approve their fake ones, it is very hard to find the victims who created their fake license cards. So, the problem is in the system where officers take bribes, or they are influenced, or they are frightened by victims to create fake license cards. This is because of using centralized databases, non-immutability of recording events done by officers, the power is centralized and lack of providing security.
 
-Out of these reasons the effective reason is non-immutability of recording events done by officers. This means in our system, somehow in some places, there is no procedure to record the activities done by officers. Even at some, if there is a system which records all activities done by officers. It is not securely maintained. Because the centralized database we use doesn’t provide immutability. Immutability here demonstrates as once the data stored in databases, they must not be changed, modified or deleted. 
+Out of these reasons the effective reason is non-immutability of recording events done by officers. This means in our system, somehow in some places, there is no procedure to record the activities done by officers. Even at some, if there is a system which records all activities done by officers. It is not securely maintained. Because the centralized database we use doesn’t provide immutability. Immutability here demonstrates as once the data stored in databases, they must not be changed, modified or deleted.
 
 When we consider the smuggling of vehicles, if we have the trustful data of vehicles, we can easily find a vehicle is smuggled or not.
 
@@ -210,6 +247,9 @@ Fig. 3.2: Formation of decentralized governing bodies
 * Prepare a Decentralized application for user-friendly application if needed.
 
 
+***
+
+
 # 4: WORKING DESCRIPTION OF PROJECT
 
 ## 4.1: Softwares, tools, and dependencies used:-
@@ -238,6 +278,9 @@ Fig. 3.2: Formation of decentralized governing bodies
 * Etherscan verification address: [Click here [16]](https://etherscan.io/) to view or explore Etherscan.io.
 
 
+***
+
+
 # 5: RESULT, INTERPRETATION OF RESULT & FUTURE WORK
 
 ## 5.1: Result:-
@@ -257,6 +300,9 @@ Successfully smart contract is created, deployed and verified. The whole impleme
 We can even create a better user-friendly application by creating Dapp. Unlike the benefits to government, private organizations can also make use of this Blockchain technology. The companies of Cab services like Uber, Ola, and other private taxi services can adopt this technology for its permanent ledger feature and it’s distributed nature. One of the applications is that live tracking the location of the vehicle with a perfect timestamp. Whenever accidents happen, a victim can easily escape by saying that he hadn’t gone to a particular place at that time. Even company owners have their location data independently, it is not trusted. Whenever their live location is pushed into the Blockchain, a victim can no longer escape from the case. This can be implemented by using IOT for locations and integrating IoT with Blockchain by pushing the data comes from IoT devices [[21]](https://www.postscapes.com/blockchains-and-the-internet-of-things/) [[22]](https://gideonvos.wordpress.com/2017/12/20/gps-iot-blockchain-integration-to-erp/).
 
 
+***
+
+
 # REFERENCES
 
 1. Satoshi Nakamoto, Bitcoin: A peer-to-peer electronic cash system, a white paper in 2008.
@@ -265,9 +311,9 @@ We can even create a better user-friendly application by creating Dapp. Unlike t
 4. Times of India, https://timesofindia.indiatimes.com/city/chennai/Two-held-for-making-fake-identity-cards-licenses/articleshow/3152797.cms, online news sited in 2008.
 5. Business standard, https://www.business-standard.com/article/specials/luxury-car-smuggling-goes-into-overdrive-197111501025_1.html, online news sited in 2013.
 6. National Informatics Centre, Government of India, http://apps.nic.in/apps/government/mee-seva-rapid-roll-out.
-7. National Informatics Centre, Government of India, http://apps.nic.in/apps/government/vahan. 
-8. Meeseva Handbook, Government of Andhra Pradesh, https://ap.meeseva.gov.in/DeptPortal/Downloads/Mee%20Seva%20Hand%20book%20Final.pdf. 
-9. Citizen Charter, Government of Andhra Pradesh, http://www.aptransport.org/html/pdf/citizen-charter-transport-2013.pdf. 
+7. National Informatics Centre, Government of India, http://apps.nic.in/apps/government/vahan.
+8. Meeseva Handbook, Government of Andhra Pradesh, https://ap.meeseva.gov.in/DeptPortal/Downloads/Mee%20Seva%20Hand%20book%20Final.pdf.
+9. Citizen Charter, Government of Andhra Pradesh, http://www.aptransport.org/html/pdf/citizen-charter-transport-2013.pdf.
 10. Solidity Open Source, https://solidity.readthedocs.io/en/v0.4.25/.
 11. Ethereum Community, https://readthedocs.org/projects/ethereum-homestead/.
 12. Dapps, Ethereum community, http://ethdocs.org/en/latest/contracts-and-transactions/developer-tools.html.
@@ -279,5 +325,8 @@ We can even create a better user-friendly application by creating Dapp. Unlike t
 18. Web3.js, Open docs, https://web3js.readthedocs.io/en/1.0/.
 19. Coursera Buffalo University, Specialization on Blockchain, https://www.coursera.org/specializations/blockchain, taken in 2018.
 20. New Zealand Transport Agency, https://vehicleinspection.nzta.govt.nz/virms/entry-certification/pre-reg-and-vin/vehicle-attributes/recording-vehicle-attributes, sited in 2013.
-21. Post capes, https://www.postscapes.com/blockchains-and-the-internet-of-things/. 
+21. Post capes, https://www.postscapes.com/blockchains-and-the-internet-of-things/.
 22. Xalentis, https://gideonvos.wordpress.com/2017/12/20/gps-iot-blockchain-integration-to-erp/
+
+
+***

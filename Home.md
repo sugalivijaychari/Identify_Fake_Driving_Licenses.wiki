@@ -41,6 +41,7 @@ Cryptography, hash tables, and digital signatures are factors of securitization 
 
 As our project need to adopt a decentralized way of authorization and decentralized servers, Blockchain Technology is more relevant to study and implement. To practically implement this system, we used to deploy smart contracts in any of the Blockchains. So, we have chosen Ethereum Blockchain is the best among private Blockchains to implement as they provide a platform to build and deploy smart contracts which are written in Solidity programming language on top of their Blockchain. Whereas, private Blockchains cost more to the service they provide compared to Ethereum Blockchain because Ethereum Blockchains have Main and Test networks. Test networks provide free ethers in which every transaction is done in Blockchain worth none. Transaction means an event happen through smart contracts we create. 
 
+![Classification of Ethereum Networks](https://github.com/sugalivijaychari/Identify_Fake_Driving_Licenses/blob/master/images/1_2.png)
 			  
 Fig. 1.2: Classification of Ethereum Networks
 
@@ -68,6 +69,8 @@ Note: Click to figures placed here to get into the official site news.
 
 [Fig. 2.1: News of Times of India showing Gang arrested in making fake ID Cards [3]](https://timesofindia.indiatimes.com/city/gurgaon/gang-making-fake-id-cards-busted-one-arrested/articleshow/65801892.cms)
 
+***
+
 ![News on Times of India showing two members caught on making fake identity cards](https://github.com/sugalivijaychari/Identify_Fake_Driving_Licenses/blob/master/images/2_2.png)
 Fig. 2.2: News on Times of India showing two members caught on making fake identity cards [4]
 
@@ -75,8 +78,10 @@ From the above proofs, we can come to a point that fake documents are creating i
 
 Another major problem is smuggling luxury vehicles to our country from other countries. This is a serious issue for the government and imports and exports department. As this affects the economy rate of our country. We need to provide a solution to this problem. The proof of showing that smuggling of luxury vehicles caught is placed here.
 Note: Click the image to get into the official site news
- 
-Fig. 2.3: News showing that smuggling luxury vehicles become a trend now overwhelming gold [5]
+
+![Image showing on smuggling vehicles](https://github.com/sugalivijaychari/Identify_Fake_Driving_Licenses/blob/master/images/2_3.png) 
+
+[Fig. 2.3: News showing that smuggling luxury vehicles become a trend now overwhelming gold [5]](https://www.business-standard.com/article/specials/luxury-car-smuggling-goes-into-overdrive-197111501025_1.html)
 
 ## 2.2: Studies on this type of problem:-
 
@@ -134,8 +139,8 @@ Up to now, the whole data of vehicles aren’t maintained by any organization fr
 
 The sources of data storage of driving license details come from Meeseva - https://ap.meeseva.gov.in and RTO office portal - http://www.aptransport.org in which Meeseva is used apply for driving license online and RTO portal is used to have the data of all driving licenses.
 These two portals are maintained in centralized servers. Those details are mentioned below:
-* Meeseva portal is maintained in SQL server. Click here [6] to view details or explore apps.nic.in.
-* RTO portal is maintained in application server TOMCAT. Click here [7] to view details or explore apps.nic.in.
+* Meeseva portal is maintained in SQL server. [Click here](http://apps.nic.in/apps/government/mee-seva-rapid-roll-out) [6] to view details or explore apps.nic.in.
+* RTO portal is maintained in application server TOMCAT. [Click here](http://apps.nic.in/apps/government/vahan) [7] to view details or explore apps.nic.in.
 
 ## 3.3: Accessibility and permissions:-
 
@@ -145,14 +150,16 @@ Meeseva portal authorization to control driving license data:
 * Citizen submits an application to Meeseva operator.
 * Road transport officer is the approval authority.
 * If road transport officer approves, certification output is given by Meeseva operator.
- 
-Fig. 3.1: Data accessibility in Meeseva portal [8]
 
-RTO portal authorization to control driving license data [9]:
+![Data accessibility in Mee Seva](https://github.com/sugalivijaychari/Identify_Fake_Driving_Licenses/blob/master/images/3_1.png)
+
+[Fig. 3.1: Data accessibility in Meeseva portal [8]](https://ap.meeseva.gov.in/DeptPortal/Downloads/Mee%20Seva%20Hand%20book%20Final.pdf)
+
+RTO portal authorization to control driving license data [[9]](http://www.aptransport.org/html/pdf/citizen-charter-transport-2013.pdf):
 * Road transport office receives the request from Meeseva operator.
 * After checking original documents of the applicant, either regional transport officer, road transport authority or deputy transport commissioner approves/disapproves the application and enter the same status in the database.
 
-## 3.4: Loopholes in the above discussed system:-
+## 3.4: Loopholes in the above-discussed system:-
 
 Loopholes in the above discussed existing system in the process of generating driving licenses to the applicant are mentioned below:
 
@@ -168,36 +175,37 @@ Above mentioned two points can happen because of the reasons we mentioned earlie
 * We have to create a decentralized eco-system which consists of all user data with aadhar details.
 * Creation of decentralized authorization.
 * We can achieve this by creating decentralized governing bodies.
-* These governing bodies belong to different departments like RTO, Meeseva, Traffic management department etc.,
-* Each member or officer in these governing bodies are added or removed by the approval of remaining members of that governing body. This fulfills the need of decentralized power.
+* These governing bodies belong to different departments like RTO, Meeseva, Traffic management department, etc.,
+* Each member or officer in these governing bodies are added or removed by the approval of remaining members of that governing body. This fulfills the need for decentralized power.
 * Each governing body is added or removed by a head governing body.
-* That means the governing bodies like RTO, Meeseva, Traffic management department are added in this decentralized eco-system by head governing body.
+* That means the governing bodies like RTO, Meeseva, Traffic management department are added in this decentralized eco-system by the head governing body.
 * After the formation of governing bodies, users or citizens can enroll into this eco-system and can request for vehicle registration.
 * Vehicle registration can be approved by a particular department say RTO.
 * RTO takes input as citizen details and license details and checks whether the details are correct or not.
-* In this eco-system every activity done by every officer is recorded permanently in ledger.
+* In this eco-system every activity done by every officer is recorded permanently in the ledger.
 * Hence, there is no chance of changing the data of applicant to create fake driving license details as everything is tracked.
-* Hence, every citizens personal and vehicle details are stored in our eco-system.
-* Now, traffic management department, one of the governing bodies in our eco-system can check for details of a citizen whether a particular person details are correct with particular vehicle details.
+* Hence, every citizen personal and vehicle details are stored in our eco-system.
+* Now, traffic management department, one of the governing bodies in our eco-system can check for details of a citizen whether particular person details are correct with particular vehicle details.
 * If details are found wrong, then appropriate action is to be taken on that person.
 * Hence if the government adopts this decentralized eco-system, no fake driving license creation is possible.
-* When comes to smuggled vehicles, while registering a vehicle in our eco-system, the whole history of that vehicle is recorded in Blockchain and is verified by particular governing body say Imports and Exports department etc.,
+* When comes to smuggled vehicles, while registering a vehicle in our eco-system, the whole history of that vehicle is recorded in Blockchain and is verified by particular governing body say Imports and Exports department, etc.,
 * As the data we have been verified and trusted, any officer who is eligible to check for smuggled vehicles can take input as vehicle number and person aadhar number and say whether the vehicle smuggled or not.
 
-	 
+![Formation of governing bodies](https://github.com/sugalivijaychari/Identify_Fake_Driving_Licenses/blob/master/images/3_2.png)
+
 Fig. 3.2: Formation of decentralized governing bodies
 
 ## 3.7: Tasks to implement the above method:-
 
-* Write a smart contract to achieve the above-mentioned method in solidity programming language.
+* Write a smart contract to achieve the above-mentioned method in the solidity programming language.
 * Choose a Blockchain network to deploy the smart contract.
 * Get a Metamask wallet to make use of chosen Blockchain network.
-* Create sample accounts and request for ethers in Faucet if network is test network.
+* Create sample accounts and request for ethers in Faucet if the network is test-network.
 * Deploy the contract.
 * Form governing bodies.
 * Create users and enter sample vehicles data.
 * Verify and validate smart contract in Etherscan.io.
-* Connect Etherscan.io with Metamask and check for execution of the smart contract.
+* Connect Etherscan.io with Metamask and check for the execution of the smart contract.
 * Test the smart contract using Truffle and Ganache-cli.
 * Prepare a Decentralized application for user-friendly application if needed.
 
@@ -227,7 +235,7 @@ Fig. 3.2: Formation of decentralized governing bodies
 
 * Blockchain network: Ropsten test network,
 * Contract hash: 0xf1fca2a9eb9202351d5aa8b5b7da12306ba6be2a,
-* Etherscan verification address: Click here [16] to view or explore Etherscan.io.
+* Etherscan verification address: [Click here [16]](https://etherscan.io/) to view or explore Etherscan.io.
 
 
 # 5: RESULT, INTERPRETATION OF RESULT & FUTURE WORK
@@ -246,7 +254,7 @@ Successfully smart contract is created, deployed and verified. The whole impleme
 
 ## 5.3: Future work:-
 
-We can even create a better user-friendly application by creating Dapp. Unlike the benefits to government, private organizations can also make use of this Blockchain technology. The companies of Cab services like Uber, Ola, and other private taxi services can adopt this technology for its permanent ledger feature and it’s distributed nature. One of the applications is that live tracking the location of the vehicle with a perfect timestamp. Whenever accidents happen, a victim can easily escape by saying that he hadn’t gone to a particular place at that time. Even company owners have their location data independently, it is not trusted. Whenever their live location is pushed into the Blockchain, a victim can no longer escape from the case. This can be implemented by using IOT for locations and integrating IoT with Blockchain by pushing the data comes from IoT devices [21] [22].
+We can even create a better user-friendly application by creating Dapp. Unlike the benefits to government, private organizations can also make use of this Blockchain technology. The companies of Cab services like Uber, Ola, and other private taxi services can adopt this technology for its permanent ledger feature and it’s distributed nature. One of the applications is that live tracking the location of the vehicle with a perfect timestamp. Whenever accidents happen, a victim can easily escape by saying that he hadn’t gone to a particular place at that time. Even company owners have their location data independently, it is not trusted. Whenever their live location is pushed into the Blockchain, a victim can no longer escape from the case. This can be implemented by using IOT for locations and integrating IoT with Blockchain by pushing the data comes from IoT devices [[21]](https://www.postscapes.com/blockchains-and-the-internet-of-things/) [[22]](https://gideonvos.wordpress.com/2017/12/20/gps-iot-blockchain-integration-to-erp/).
 
 
 # REFERENCES

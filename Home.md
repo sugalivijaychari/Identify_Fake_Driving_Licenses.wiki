@@ -1,3 +1,6 @@
+***
+
+
 # ABSTRACT
 
 In the modern generation, storing and monitoring the data is a huge challenge. Every organization should take care of security issues to protect the data. Most of the organizations use centralized servers and databases to save, control, monitor the data of an organization. This practice is not standardized as some of the factors affect to steal the data in centralized databases. Those factors can be distinguished as internal and external factors.
@@ -8,21 +11,25 @@ With respect to external factors, hackers by using more computational power can 
 
 Many of the organizations in our country are maintaining their data in centralized servers. Hence protecting such centralized servers cost more. So, for most of the governmental organizations which are having demand are chosen to secure more and for rest, they aren’t. For example, aadhar maintenance is more secured than election cards, bus and rail tickets, license cards and many more. However, aadhar maintenance also vulnerable based on the above factors we discussed. In such kind of situations, adopting standardized and secured practices of storing, controlling and maintaining the data is important.
 
-In this project, we have chosen one of the governmental systems, identified the most occurring problems in it and solved by adopting decentralized way authorization techniques and by using decentralized databases. Blockchain [1] is the technology which is a decentralized database, distributed network, permanent recordable ledger, and two-way encrypted system. We used this blockchain protocol to solve the issues found in identified problems.
+In this project, we have chosen one of the governmental systems, identified the most occurring problems in it and solved by adopting decentralized way authorization techniques and by using decentralized databases. [Blockchain [1]](https://bitcoin.org/bitcoin.pdf) is the technology which is a decentralized database, distributed network, permanent recordable ledger, and two-way encrypted system. We used this blockchain protocol to solve the issues found in identified problems.
 
-Other major problem is smuggling luxury vehicles to our country from other countries. It happens due to a lack of data maintenance and putting trust in the centralized governing body. We came up with a solution to maintain the data of vehicle manufacturers, imported dates, vehicle owners, country of origin, date of manufacture, data of selling and buying, etc., to track whether a particular vehicle is smuggled or not using trusted and decentralized authority system.
+Another major problem is smuggling luxury vehicles to our country from other countries. It happens due to a lack of data maintenance and putting trust in the centralized governing body. We came up with a solution to maintain the data of vehicle manufacturers, imported dates, vehicle owners, country of origin, date of manufacture, data of selling and buying, etc., to track whether a particular vehicle is smuggled or not using trusted and decentralized authority system.
+
+
+***
 
 
 # 1: INTRODUCTION
 
 ## 1.1: About Blockchain Technology:-
 
-Blockchain technology is introduced to the world by a white paper “Bitcoin, a peer-to-peer cash system” written by Satoshi Nakamoto [1], an anonymous person or group persons. Blockchain technology is cumulative of all other technologies such as decentralized servers, distributed networks, smart contracts, digital signatures, cryptography, hash tables and more. All these technologies are underpinned technologies used in Bitcoin white paper. 
+Blockchain technology is introduced to the world by a white paper “Bitcoin, a peer-to-peer cash system” written by Satoshi Nakamoto [[1]](https://bitcoin.org/bitcoin.pdf), an anonymous person or group persons. Blockchain technology is cumulative of all other technologies such as decentralized servers, distributed networks, smart contracts, digital signatures, cryptography, hash tables and more. All these technologies are underpinned technologies used in Bitcoin white paper. 
 
 Decentralized servers are the databases which are not a single entity. Groups of databases which is located in different places are synchronized as a single database is referred to as “Decentralized servers”. This means the data present in a database is replicated to many. The advantage of this is tampering of data is highly impossible as to tamper the data, it must do to all the replicated databases. The data remain as identical and unique where redundancy is not possible.
 
- 
-Fig. 1.1: Variance in networks [2]
+![Variance in Networks](https://github.com/sugalivijaychari/Identify_Fake_Driving_Licenses/blob/master/images/1_1.png)
+
+[Fig. 1.1: Variance in networks [2]](https://www.edureka.co/blockchain-training?gclid=EAIaIQobChMIupS5ztSN3wIVVg4rCh1UAgk8EAAYASAAEgJ18_D_BwE)
 
 A distributed network is a network having nodes or databases connected directly with each other nodes or databases. It is used to perform tasks accurately, effectively and efficiently. The trust is distributed among a group of persons in a distributed system. The power of accessibility won’t be centralized.
 
@@ -43,8 +50,9 @@ As there are more developers who build smart contracts on top of Ethereum Blockc
 
 All the issues we have mentioned earlier can only be solved by studying the Blockchain Technology to our proposed study.
 
- 
-Fig. 1.3: Potential applications of Blockchain Technology [2]
+![Potential applications of Blockchain Technology](https://github.com/sugalivijaychari/Identify_Fake_Driving_Licenses/blob/master/images/1_3.png)
+
+[Fig. 1.3: Potential applications of Blockchain Technology [2]](https://www.edureka.co/blockchain-training?gclid=EAIaIQobChMIupS5ztSN3wIVVg4rCh1UAgk8EAAYASAAEgJ18_D_BwE)
 
 The fourth quadrant of the above figure Fig. 1.3 is “Identity Management”. Identity management is useful to solve the problems like aadhar maintenance, election cards, bus and rail tickets, license cards and many more. We can easily detect frauds and run governmental organizations securely. 
 
@@ -54,10 +62,13 @@ The fourth quadrant of the above figure Fig. 1.3 is “Identity Management”. I
 ## 2.1: Brief background of the problem:-
 
 As we mentioned earlier in the abstract, the governmental organizations which deal with the issuance of important documents such as driving licenses, PAN cards, and voter identity cards which are maintained through centralized servers had a flaw in their system. These are the organizations which are not maintained with high security with a high budget, unlike aadhar data storages. There are many situations and incidents that frauds had created fake driving licenses, PAN cards and voter cards to get passport and bank loans. The proof of showing those incidents happen are placed here.
-Note: Click to figures placed here to get into the official site news
- 
-Fig. 2.1: News of Times of India showing Gang arrested in making fake ID Cards [3]
- 
+Note: Click to figures placed here to get into the official site news.
+
+![News on Times of India showing Gang arrested in making fake ID cards](https://github.com/sugalivijaychari/Identify_Fake_Driving_Licenses/blob/master/images/2_1.png)
+
+[Fig. 2.1: News of Times of India showing Gang arrested in making fake ID Cards [3]](https://timesofindia.indiatimes.com/city/gurgaon/gang-making-fake-id-cards-busted-one-arrested/articleshow/65801892.cms)
+
+![News on Times of India showing two members caught on making fake identity cards](https://github.com/sugalivijaychari/Identify_Fake_Driving_Licenses/blob/master/images/2_2.png)
 Fig. 2.2: News on Times of India showing two members caught on making fake identity cards [4]
 
 From the above proofs, we can come to a point that fake documents are creating illegally and using for making passports, getting loans, etc., This is a serious allegation on Indian government in which there is a need to take care of the issue. Because it leads to huge problems for the Indian government.
